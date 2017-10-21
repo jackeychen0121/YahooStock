@@ -17,6 +17,7 @@
 #   python3 yahoo_surface_scraper.py WFC,AAPL Balance extracts.json Quarterly
 # Feel free to email connor@exceleri.com with any questions, concerns, or improvement ideas!
 
+import utils.session
 import os
 import sys
 import re
